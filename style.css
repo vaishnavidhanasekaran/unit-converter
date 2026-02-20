@@ -1,0 +1,32 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: rgb(249, 252, 251)
+}
+.unit {
+    width: 300px;
+    margin: 100px auto;
+    padding: 50px;
+    background-color: aqua;
+    text-align: center;
+    border-radius: 20px;
+}
+.unit h1 {
+    padding-top: 0;
+    margin-top: 0%;
+}
+input, select, button {
+    width: 90%;
+    margin: 10px;
+    padding: 8px;
+}
+.flxe {
+    display: flex;
+}
+button {
+    background-color:  rgb(238, 79, 111);
+    color: rgb(0, 3, 6);
+    border: none;
+}
+button:hover {
+    background-color: whitesmoke;
+}
